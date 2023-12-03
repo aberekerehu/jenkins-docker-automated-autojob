@@ -55,7 +55,7 @@ Then, do the following:
 ```
 pipeline {
     ... code here ...
-                git branch: 'main', url: 'https://github.com/vladislav-vitalyevich-panin/TestRepository.git' <-- This repository must be changed to your repository's clone URL.
+                git branch: 'main', url: 'https://github.com/aberekerehu/Jenkins_test_repo.git' <-- This repository must be changed to your repository's clone URL.
     ... code here ...
 }
 
@@ -71,7 +71,7 @@ JENKINS_ADMIN_ID=admin JENKINS_ADMIN_PASSWORD=password JENKINSFILE_IMPLANTED_GH_
 ```
 pipeline {
     ... code here ...
-                git branch: 'main', url: 'https://github.com/vladislav-vitalyevich-panin/TestRepository.git' <-- This repository must be changed to your repository's clone URL.
+                git branch: 'main', url: 'https://github.com/aberekerehu/Jenkins_test_repo.git' <-- This repository must be changed to your repository's clone URL.
     ... code here ...
 }
 
